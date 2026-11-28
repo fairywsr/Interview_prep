@@ -52,6 +52,7 @@
 // console.log(result);
 
 // Products ki total inventory value calculate karo. Har product ki quantity ko price se multiply karke total nikalo.
+
 // const products = [
 //   { name: "Laptop", price: 1000, quantity: 2 },
 //   { name: "Mobile", price: 500, quantity: 3 },
@@ -59,3 +60,51 @@
 //   { name: "Mouse", price: 25, quantity: 4 },
 //   { name: "Monitor", price: 300, quantity: 2 },
 // ];
+// const result = products.reduce((acc, product) => {
+//   return acc + product.price * product.quantity;
+// }, 0);
+// console.log(result);
+
+// Array mein pehla student find karo jiske marks 80 se zyada hain.
+// const students = [10, 40, 50, 50, 44, 88, 90, 709, 456, 30];
+// const result = students.find((marks) => {
+//   return marks > 80;
+// });
+// console.log(result);
+
+// Check karo kya koi student 90 ya us se zyada marks rakhta hai, aur kya har student passing hai (marks >= 50). Dono results return karo.
+// const students = [
+//   { name: "Ali", marks: 65 },
+//   { name: "Sara", marks: 90 },
+//   { name: "Ahmed", marks: 45 },
+//   { name: "Ayesha", marks: 80 },
+//   { name: "Bilal", marks: 72 },
+//   { name: "Zoya", marks: 38 },
+// ];
+// const result = students.some((student) => student.marks >= 50);
+// const result1 = students.every((student) => student.marks > 50);
+// console.log(result, result1);
+
+// Transactions ko type ke mutabiq group karke total amount calculate karo.
+// const transactions = [
+//   { id: 1, type: "income", amount: 5000 },
+//   { id: 2, type: "expense", amount: 1200 },
+//   { id: 3, type: "income", amount: 3000 },
+//   { id: 4, type: "expense", amount: 800 },
+//   { id: 5, type: "income", amount: 2000 },
+//   { id: 6, type: "expense", amount: 1500 },
+//   { id: 7, type: "income", amount: 700 },
+//   { id: 8, type: "expense", amount: 500 },
+// ];
+// const result = transactions.reduce(
+//   (acc, curr) => {
+//     acc[curr.type] += curr.amount;
+//     return acc;
+//   },
+//   {
+//     income: 0,
+//     expense: 0,
+//   },
+// );
+
+// console.log(result);
