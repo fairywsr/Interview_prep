@@ -52,10 +52,10 @@
 // console.log(result);
 
 // Products ki total inventory value calculate karo. Har product ki quantity ko price se multiply karke total nikalo.
-const products = [
-  { name: "Laptop", price: 1000, quantity: 2 },
-  { name: "Mobile", price: 500, quantity: 3 },
-  { name: "Keyboard", price: 50, quantity: 5 },
-  { name: "Mouse", price: 25, quantity: 4 },
-  { name: "Monitor", price: 300, quantity: 2 },
-];
+// const products = [
+//   { name: "Laptop", price: 1000, quantity: 2 },
+//   { name: "Mobile", price: 500, quantity: 3 },
+//   { name: "Keyboard", price: 50, quantity: 5 },
+//   { name: "Mouse", price: 25, quantity: 4 },
+//   { name: "Monitor", price: 300, quantity: 2 },
+// ];
