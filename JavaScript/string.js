@@ -61,7 +61,10 @@
 // }
 // console.log(countFrequency("Banana"));
 
-const obj = new Object();
-obj["hello"] = obj.hello = 3;
-obj["hello_jj"];
-console.log(obj);
+// reverse string ----javascript
+const word = "javascript";
+let reverseWord = "";
+for (let i = word.length - 1; i >= 0; i--) {
+  reverseWord += word[i];
+}
+console.log(reverseWord);
