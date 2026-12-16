@@ -108,3 +108,53 @@
 // );
 
 // console.log(result);
+
+const products = [
+  { name: "Laptop", price: 80000, category: "electronics" },
+  { name: "Phone", price: 50000, category: "electronics" },
+  { name: "Book", price: 1200, category: "education" },
+  { name: "Chair", price: 7000, category: "furniture" },
+  { name: "Keyboard", price: 3000, category: "electronics" },
+];
+const discountProduct = products.filter((product) => product.price > 10000);
+// console.log(discountProduct);
+
+const users = [
+  { id: 1, name: "Ali", age: 17 },
+  { id: 2, name: "Sara", age: 24 },
+  { id: 3, name: "Ahmed", age: 21 },
+  { id: 4, name: "Ayesha", age: 16 },
+];
+const userId = users.filter((user) => user.id == 3);
+// console.log(userId);
+
+const expenses = [1200, 800, 1500, 700, 2000, 500];
+const totalExpense = expenses.reduce((acc, cur) => acc + cur, 0);
+// console.log(totalExpense);
+
+// const user = {
+//   name: "Sara",
+//   age: 22,
+//   city: "Lahore",
+//   profession: "Developer",
+// };
+// const user1 = {
+//     user.city: "Karachi";
+//     user.age: 25
+// }
+
+const students = [
+  { name: "Ali", marks: [70, 80, 90] },
+  { name: "Sara", marks: [85, 95, 90] },
+  { name: "Ahmed", marks: [40, 50, 60] },
+  { name: "Ayesha", marks: [90, 90, 100] },
+];
+const averageMarks = students.map((student) => {
+  const sum = student.marks.reduce((total, curr) => total + curr, 0);
+  const average = sum / student.marks.length;
+  return {
+    name: student.name,
+    averageMarks: average.toFixed(2),
+  };
+});
+// console.log(averageMarks);
